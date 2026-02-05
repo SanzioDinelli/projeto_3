@@ -1,0 +1,22 @@
+{
+  "tables": [
+    {
+      "name": "usuarios",
+      "columns": [
+        "id INTEGER PRIMARY KEY AUTOINCREMENT",
+        "nome TEXT NOT NULL",
+        "email TEXT UNIQUE",
+        "criado_em DATETIME DEFAULT CURRENT_TIMESTAMP"
+      ]
+    },
+    {
+      "name": "produtos",
+      "columns": [
+        "id INTEGER PRIMARY KEY AUTOINCREMENT",
+        "nome TEXT NOT NULL",
+        "preco REAL",
+        "estoque INTEGER"
+      ]
+    }
+  ]
+}
